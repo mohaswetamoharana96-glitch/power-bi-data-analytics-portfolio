@@ -1,27 +1,38 @@
-E-commerce Performance Analysis
-Project Overview
-This project focuses on analyzing e-commerce business performance using Power BI.
-Key Business Metrics
-Total Revenue
-Total Orders
-Average Order Value (AOV)
-Product Performance
-Customer Analysis
-Cart Abandonment Rate
-Cart Recovery Rate
-Tools Used
-Power BI Desktop
-Power Query
-DAX
-Excel
-Business Objectives
-Monitor weekly sales performance.
-Identify top-performing products.
-Understand customer purchasing patterns.
-Analyze abandoned and recovered carts.
-Generate actionable business insights.
-Project Deliverables
-Interactive Power BI Dashboard
-KPI Analysis
-Business Insights
-Recommendations
+# E-commerce Performance Analysis | Power BI
+
+## Project Overview
+An interactive Power BI project designed to analyze e-commerce sales, customer behavior, product performance and shopping cart activities.
+
+## Dashboard Pages
+
+### 1. Executive Overview
+Business performance and overall KPIs.
+
+### 2. Order Analysis
+Revenue, order trends and weekly performance.
+
+### 3. Product Analysis
+Product revenue and top-performing products.
+
+### 4. Customer Analysis
+Customer segmentation and purchasing behavior.
+
+### 5. Cart Analysis
+Abandoned carts, recovered carts and conversion performance.
+
+## Tools & Technologies
+- Power BI Desktop
+- DAX
+- Power Query
+- Excel
+
+## Business Objectives
+- Monitor business performance.
+- Identify revenue trends.
+- Understand customer behavior.
+- Identify cart abandonment opportunities.
+- Support data-driven decisions.
+
+## Key Deliverables
+Five interactive dashboard pages with business-focused KPIs and insights.
+
