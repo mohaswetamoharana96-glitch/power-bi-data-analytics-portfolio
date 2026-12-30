@@ -41,17 +41,23 @@ The project uses four relational tables:
 
 | Metric | Result |
 |---|---:|
-| Total Revenue | ₹168,000 |
-| Total Orders | 6 |
-| Average Order Value | ₹28,000 |
+| Completed Revenue | ₹156,000 |
+| Completed Orders | 5 |
+| Average Order Value | ₹31,200 |
+| Pending Orders | 1 |
+| Pending Order Value | ₹12,000 |
+
+All sales performance analysis uses completed orders only.
 
 ## Key Business Insights
+
 - January recorded the highest monthly revenue at ₹84,000.
 - February revenue declined to ₹17,000.
-- March revenue recovered to ₹67,000.
-- Rahul was the highest-spending customer.
-- Laptop was the top revenue-generating product.
-- Electronics contributed more revenue than Accessories.
+- March revenue recovered to ₹55,000, growing 223.53% month over month.
+- Laptop generated the highest product revenue at ₹110,000.
+- Rahul was the highest-spending customer at ₹61,000.
+- Electronics contributed 94.2% of completed revenue.
+- High-value customers contributed 74.4% of completed revenue.
 
 ## Tools Used
 - MySQL 8.0
