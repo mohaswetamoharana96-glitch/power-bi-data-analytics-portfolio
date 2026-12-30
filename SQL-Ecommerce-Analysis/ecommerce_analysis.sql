@@ -35,11 +35,12 @@ SELECT
 FROM Order_Items oi
 JOIN Products p
     ON oi.Product_id = p.Product_id
+JOIN Orders o
+    ON oi.Order_id = o.Order_id
+WHERE o.Order_status = 'Completed'
 GROUP BY p.Product_name
 ORDER BY Product_Revenue DESC
 LIMIT 5;
-
-
 -- 5. Top Customers by Revenue
 SELECT
     c.Customer_name,
@@ -49,6 +50,7 @@ JOIN Orders o
     ON c.Customer_id = o.Customer_id
 JOIN Order_Items oi
     ON o.Order_id = oi.Order_id
+WHERE o.Order_status = 'Completed'
 GROUP BY c.Customer_id, c.Customer_name
 ORDER BY Customer_Revenue DESC;
 
@@ -98,6 +100,9 @@ SELECT
 FROM Products p
 JOIN Order_Items oi
     ON p.Product_id = oi.Product_id
+JOIN Orders o
+    ON oi.Order_id = o.Order_id
+WHERE o.Order_status = 'Completed'
 GROUP BY p.Category
 ORDER BY Category_Revenue DESC;
 
@@ -109,6 +114,7 @@ SELECT
 FROM Orders o
 JOIN Order_Items oi
     ON o.Order_id = oi.Order_id
+WHERE o.Order_status = 'Completed'
 GROUP BY o.Order_id
 HAVING SUM(oi.Quantity * oi.Unit_Price) > 20000
 ORDER BY Total_Order_Value DESC;
@@ -130,6 +136,7 @@ JOIN Orders o
     ON c.Customer_id = o.Customer_id
 JOIN Order_Items oi
     ON o.Order_id = oi.Order_id
+WHERE o.Order_status = 'Completed'
 GROUP BY c.Customer_id, c.Customer_name
 ORDER BY Total_Spent DESC;
 
@@ -154,6 +161,7 @@ JOIN Orders o
     ON c.Customer_id = o.Customer_id
 JOIN Order_Items oi
     ON o.Order_id = oi.Order_id
+WHERE o.Order_status = 'Completed'
 GROUP BY c.Customer_id, c.Customer_name
 HAVING SUM(oi.Quantity * oi.Unit_Price) > (
     SELECT AVG(Customer_Total)
@@ -163,6 +171,7 @@ HAVING SUM(oi.Quantity * oi.Unit_Price) > (
         FROM Orders o2
         JOIN Order_Items oi2
             ON o2.Order_id = oi2.Order_id
+        WHERE o2.Order_status = 'Completed'
         GROUP BY o2.Customer_id
     ) AS Customer_Spending
 )
