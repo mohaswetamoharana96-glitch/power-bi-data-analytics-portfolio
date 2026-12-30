@@ -16,7 +16,7 @@ This project analyzes e-commerce sales data using MySQL 8.0 to identify revenue 
 ### 1. Monthly Revenue Performance
 - January revenue: ₹84,000
 - February revenue: ₹17,000
-- March revenue: ₹67,000
+- March revenue: ₹55,000
 - Revenue declined significantly in February and recovered in March.
 
 ### 2. Customer Performance
