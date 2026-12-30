@@ -1,30 +1,58 @@
-# E-commerce Business Insights
+# E-commerce Sales Analysis – Business Insights
 
-## Analysis Objectives
+## Project Overview
+This project analyzes e-commerce sales data using MySQL 8.0 to identify revenue trends, customer spending patterns, product performance, and business opportunities.
 
-The SQL analysis focuses on five key business areas.
+## Key Business Metrics
 
-### 1. Revenue Performance
-Measure total revenue and understand overall business performance.
+| KPI | Result |
+|---|---:|
+| Total Revenue | ₹168,000 |
+| Total Orders | 6 |
+| Average Order Value | ₹28,000 |
 
-### 2. Order Performance
-Track total orders and identify changes in purchasing activity.
+## Key Findings
 
-### 3. Average Order Value
-Understand the average amount customers spend per order.
+### 1. Monthly Revenue Performance
+- January revenue: ₹84,000
+- February revenue: ₹17,000
+- March revenue: ₹67,000
+- Revenue declined significantly in February and recovered in March.
 
-### 4. Monthly Sales Trends
-Identify high-performing and low-performing sales months.
+### 2. Customer Performance
+- Rahul generated ₹61,000 in revenue.
+- Sneha generated ₹55,000 in revenue.
+- These customers represent important high-value customer segments.
 
-### 5. Product Performance
-Identify the top 10 revenue-generating products.
+### 3. Product Performance
+- Laptop is the leading revenue-generating product.
+- Mobile is another major contributor.
+- Electronics generates more revenue than Accessories.
 
-## Business Value
+### 4. Customer Segmentation
+Customers were classified into High Value, Medium Value, and Low Value segments using SQL CASE WHEN.
 
-These metrics help management:
-- Monitor revenue performance.
-- Understand customer purchasing patterns.
-- Identify high-performing products.
-- Evaluate sales trends.
-- Make data-driven business decisions.
+### 5. Revenue Growth Analysis
+CTEs and the LAG() window function were used to calculate month-over-month revenue changes and growth percentages.
 
+## Business Recommendations
+
+1. Focus on retaining high-value customers through targeted loyalty campaigns.
+2. Investigate the February revenue decline and identify the reasons.
+3. Promote top-performing products to improve revenue.
+4. Develop marketing campaigns for lower-performing product categories.
+5. Monitor monthly revenue trends to identify growth opportunities.
+
+## Tools and Technologies
+- MySQL 8.0
+- SQL
+- DB Fiddle
+- GitHub
+
+## Skills Demonstrated
+- Data querying and manipulation
+- Joins and aggregations
+- Subqueries and CTEs
+- CASE WHEN statements
+- Window functions (LAG)
+- Business analysis and insight generation
