@@ -2,23 +2,30 @@
 -- E-commerce Sales Analysis Using SQL
 -- Database: MySQL 8.0
 
--- 1. Total Revenue
+-- 1. Total Completed Revenue
 SELECT
-    SUM(Quantity * Unit_Price) AS Total_Revenue
-FROM Order_Items;
+    SUM(oi.Quantity * oi.Unit_Price) AS Total_Revenue
+FROM Orders o
+JOIN Order_Items oi
+    ON o.Order_id = oi.Order_id
+WHERE o.Order_status = 'Completed';
 
 
--- 2. Total Orders
+-- 2. Total Completed Orders
 SELECT
     COUNT(*) AS Total_Orders
-FROM Orders;
+FROM Orders
+WHERE Order_status = 'Completed';
 
 
--- 3. Average Order Value (AOV)
+-- 3. Average Order Value (Completed Orders)
 SELECT
-    SUM(Quantity * Unit_Price) /
-    COUNT(DISTINCT Order_id) AS Average_Order_Value
-FROM Order_Items;
+    SUM(oi.Quantity * oi.Unit_Price) /
+    COUNT(DISTINCT o.Order_id) AS Average_Order_Value
+FROM Orders o
+JOIN Order_Items oi
+    ON o.Order_id = oi.Order_id
+WHERE o.Order_status = 'Completed';
 
 
 -- 4. Top 5 Products by Revenue
