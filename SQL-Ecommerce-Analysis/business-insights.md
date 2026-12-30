@@ -7,9 +7,9 @@ This project analyzes e-commerce sales data using MySQL 8.0 to identify revenue 
 
 | KPI | Result |
 |---|---:|
-| Total Revenue | ₹168,000 |
-| Total Orders | 6 |
-| Average Order Value | ₹28,000 |
+| Total Revenue | ₹156,000 |
+| Total Orders | 5 |
+| Average Order Value | ₹31,200 |
 
 ## Key Findings
 
