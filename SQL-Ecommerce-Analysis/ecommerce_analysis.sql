@@ -60,6 +60,7 @@ SELECT
 FROM Orders o
 JOIN Order_Items oi
     ON o.Order_id = oi.Order_id
+WHERE o.Order_status = 'Completed'
 GROUP BY DATE_FORMAT(o.Order_date, '%Y-%m')
 ORDER BY Month;
 
